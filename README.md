@@ -1,6 +1,6 @@
 ## Hi there 👋
 I'm currently working on a portfolio website to showcase my work.
-Recently I'm learning Julia scripting. 
+Recently I'm learning Julia scripting and picking up Java in University.
 
 My mainly used language is Python. 
 <!--
